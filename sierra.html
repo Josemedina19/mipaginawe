@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danzas Típicas de la Sierra Peruana</title>
+
+    <link rel="stylesheet" href="sierra.css" />
+    <script src="sierra.js" defer></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            background: #f0f5f5;
+            color: #333;
+        }
+        h1, h2 {
+            color: #4a6fa5;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 40px;
+        }
+        .slideshow {
+            margin: 30px 0;
+            text-align: center;
+        }
+        #imagen {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: opacity 0.5s ease-in-out;
+        }
+        footer {
+            margin-top: 40px;
+            font-style: italic;
+            color: #555;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Danzas Típicas de la Sierra Peruana</h1>
+    <p>
+        La sierra del Perú posee una rica tradición cultural con danzas que reflejan la vida en las montañas, las celebraciones agrícolas y las creencias ancestrales. Estas danzas se caracterizan por sus trajes coloridos, música con instrumentos tradicionales y movimientos que narran historias de la comunidad.
+    </p>
+
+    <section>
+        <article>
+            <h2>1. Huayno</h2>
+            <ul>
+                <li>Es la danza y música más popular de la sierra peruana.</li>
+                <li>Combina melodías alegres con letras que hablan del amor y la vida cotidiana.</li>
+                <li>Se baila en parejas con pasos rápidos y movimientos coordinados.</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2>2. Carnaval de Negros y Blancos</h2>
+            <ul>
+                <li>Celebración que incluye danzas y desfiles, destacada en Puno y otras regiones andinas.</li>
+                <li>Expresa la mezcla cultural y la alegría del pueblo andino.</li>
+                <li>Los bailarines usan máscaras y trajes coloridos que representan personajes tradicionales.</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2>3. Huaylash</h2>
+            <ul>
+                <li>Danza ritual originaria de la región de Huánuco.</li>
+                <li>Representa la lucha entre comunidades y la protección de la naturaleza.</li>
+                <li>Los bailarines visten con trajes llamativos y llevan bastones que usan en la coreografía.</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2>4. Qhapaq Qolla</h2>
+            <ul>
+                <li>Celebrada en Puno, esta danza honra a los comerciantes de las alturas (qollas).</li>
+                <li>Los trajes incluyen llamativos ponchos, sombreros adornados y cascabeles.</li>
+                <li>Es una danza festiva que mezcla devoción y alegría.</li>
+            </ul>
+        </article>
+    </section>
+
+    <div class="slideshow">
+        <img id="imagen" src="" alt="Foto de danza típica de la sierra peruana" />
+    </div>
+
+    <footer>
+        Las danzas serranas son un símbolo de identidad y resistencia cultural en el Perú, que mantienen vivas las tradiciones ancestrales y el amor por la tierra.
+    </footer>
+
+    <script>
+        const imagenes = [
+            "sierra danza/imagen1.jpg",
+            "sierra danza/imagen2.jpg",
+            "sierra danza/imagen3.jpg",
+            "sierra danza/imagen4.jpg",
+            "sierra danza/imagen5.jpg",
+            "sierra danza/imagen6.jpg",
+            "sierra danza/imagen7.jpg",
+            "sierra danza/imagen8.jpg",
+            "sierra danza/imagen9.jpg",
+            "sierra danza/images10.jpg"
+        ];
+
+        let indice = 0;
+        const img = document.getElementById("imagen");
+
+        function mostrarSiguienteFoto() {
+            img.style.opacity = 0;
+
+            setTimeout(() => {
+                img.src = imagenes[indice];
+                img.style.opacity = 1;
+
+                indice = (indice + 1) % imagenes.length;
+            }, 500);
+        }
+
+        mostrarSiguienteFoto();
+        setInterval(mostrarSiguienteFoto, 3000);
+    </script>
+
+</body>
+</html>

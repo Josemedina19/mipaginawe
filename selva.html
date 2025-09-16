@@ -1,0 +1,78 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>selva</title>
+
+        <link rel="stylesheet" href="selva.css">
+        <link rel="stylesheet" href="selva.js">
+    </head>
+    <body>
+        <h1>Danzas típicas de la selva peruana</h1>
+        <p>La selva peruana destaca por su enorme diversidad cultural, con tradiciones indígenas ancestrales que se expresan a través de sus danzas llenas de simbolismo, conexión con la naturaleza y espiritualidad.</p>
+        <ul>
+        <h2>1. Danza de la Anaconda</h2>
+        <ul>
+            <li>Representa a la serpiente sagrada, símbolo de la selva y la vida.</li>
+            <li>Se baila durante ceremonias rituales para pedir protección y fertilidad.</li>
+            <li>Los movimientos imitan los movimientos sinuosos de la anaconda en el río.</li>
+        </ul>
+        <br>
+        <h2>2. Danza de los Capires</h2>
+        <ul>
+            <li>Originaria de las comunidades awajún y wampis.</li>
+            <li>Esta danza guerrera muestra la fuerza y el valor de los guerreros indígenas.</li>
+            <li>Los tambores y flautas de caña marcan el ritmo intenso y solemne.</li>
+        </ul>
+        <br>
+        <h2>3. Danza del Paujil</h2>
+        <ul>
+            <li>Inspirada en el ave típica de la selva, el paujil.</li>
+            <li>Es un baile de celebración que representa la unión y el respeto por la naturaleza.</li>
+            <li>Se usan trajes coloridos y plumas naturales para resaltar la conexión con el entorno.</li>
+        </ul>
+    </ul>
+
+    <div class="slideshow">
+        <img id="imagen" src="" alt="Foto actual">
+    </div>
+
+    <script>
+            const imagenes = [
+                "selva danza/selva1.jpg",
+                "selva danza/selva2.jpg",
+                "selva danza/selva3.jpg",
+                "selva danza/selva4.jpg",
+                "selva danza/selva5.jpg",
+                "selva danza/selva6.jpg",
+                "selva danza/selva7.jpg",
+                "selva danza/selva8.jpg",
+                "selva danza/selva9.jpg",
+                "selva danza/selva10.jpg"
+            ];
+
+            let indice = 0;
+            const img = document.getElementById("imagen");
+
+            function mostrarSiguienteFoto() {
+                img.style.opacity = 0;
+
+                setTimeout(() => {
+                    img.src = imagenes[indice];
+                    img.style.opacity = 1;
+
+                    indice = (indice + 1) % imagenes.length;
+                }, 500);
+            }
+
+            mostrarSiguienteFoto();
+
+            setInterval(mostrarSiguienteFoto, 3000);
+    </script>
+
+        <footer>
+            Las danzas selváticas reflejan la profunda conexión de las comunidades indígenas con su entorno natural, transmitiendo historias, tradiciones y respeto por la biodiversidad del Perú.
+        </footer>
+    </body>
+    </html>

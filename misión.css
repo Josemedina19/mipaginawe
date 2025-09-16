@@ -1,0 +1,105 @@
+/* estilos-mision-piola.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 40px 20px;
+    background: linear-gradient(135deg, #2af598 0%, #009efd 100%);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 35px 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: transform 0.4s cubic-bezier(.25,.8,.25,1);
+    cursor: default;
+}
+
+.container:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.45);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    animation: fadeInScale 0.8s ease forwards;
+    opacity: 0;
+    transform: scale(0.9);
+    margin-bottom: 25px;
+}
+
+@keyframes fadeInScale {
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 2.6rem;
+    margin-bottom: 18px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+p {
+    font-size: 1.25rem;
+    line-height: 1.75;
+    color: #e0f7fa;
+    font-weight: 400;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+button.cta {
+    margin-top: 30px;
+    padding: 14px 40px;
+    background: #00b8d4;
+    border: none;
+    border-radius: 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0,184,212,0.6);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+button.cta:hover {
+    background: #0092a8;
+    box-shadow: 0 12px 28px rgba(0,146,168,0.85);
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 25px 15px;
+    }
+    .container {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+    h2 {
+        font-size: 2rem;
+    }
+    p {
+        font-size: 1.1rem;
+    }
+    button.cta {
+        padding: 12px 32px;
+        font-size: 1rem;
+    }
+}

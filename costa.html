@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>costa</title>
+
+    <link rel="stylesheet" href="costa.css">
+    <link rel="stylesheet" href="costa.js">
+
+
+</head>
+<body>
+    <h1>danzas tipicias de la costa peruana </h1>
+    <p>La costa del Perú se caracteriza por una gran riqueza cultural que mezcla influencias indígenas, africanas y españolas. Sus danzas reflejan alegria, ritmo y energía, muchas de ellas ligadas a fiestas religiosas, celebraciones agrícolas o al foldore popular</p>
+    <ul>
+    <h2>1 Marinera</h2>
+    <ul>
+    <li>Considerada la danza nacional del Perú.</li>
+    <li>Representa el coqueteo y la conquista entre el hombre y la mujer.</li>
+    <li>Se baila con pañuelos y tiene diversas variantes: norteña, limeña y serrana.</li>
+   </ul>
+    <br>
+    <h2>2 Festejo</h2>
+    <ul>
+    <li>De origen afroperuano.</li>
+    <li>Alegre y lleno de energía, expresa fuerza, sensualidad y resistencia cultural.</li>
+   <li>Los tambores y cajones marcan el ritmo principal.</li>
+    <br> 
+    <h2>3 Alcatraz</h2>
+    <ul>muy popular en lima y el callao</ul><li>
+    <li>"Se baila con un cono de papel o trozo de tela sujeto en la parte trasera del bailarín, que la pareja intenta encender con una vela."</li>
+    <li>
+   </li>Es un baile de picardia y himor. <li>
+
+
+
+
+    </ul>
+  <div class="slideshow">
+    <img id="imagen" src="" alt="Foto actual">
+  </div>
+
+  <script>
+   
+        const imagenes = [
+            "costa danza/costa1.jpg",
+            "costa danza/costa2.jpg",
+            "costa danza/costa3.jpg",
+            "costa danza/costa4.jpg",
+            "costa danza/costa5.jpg",
+            "costa danza/costa6.jpg",
+            "costa danza/costa7.jpg",
+            "costa danza/costa8.jpg",
+            "costa danza/costa9.jpg",
+            "costa danza/costa10.jpg"
+        ];
+
+        let indice = 0;
+        const img = document.getElementById("imagen");
+
+        function mostrarSiguienteFoto() {
+            img.style.opacity = 0;
+
+            setTimeout(() => {
+                img.src = imagenes[indice];
+                img.style.opacity = 1;
+
+                indice = (indice + 1) % imagenes.length;
+            }, 500);
+        }
+
+ 
+        mostrarSiguienteFoto();
+
+        setInterval(mostrarSiguienteFoto, 3000);
+    </script>
+
+
+
+    <div>
+
+
+    </div>
+
+
+    <footer>
+        Las danzas costeñas son un reflejo vibrante de la diversidad cultural del Perú, con ritmos alegres, llenos de sabor y energía, que acompañan las festividades religiosas, sociales y comunitarias.
+    </footer>
+
+    
+</body>
+</html>

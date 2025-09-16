@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Danzas Principales del Perú</title>
+  <style>
+    /* Fuente y fondo */
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #a6dcef, #c7f0f6);
+      color: #1b263b;
+      margin: 0;
+      padding: 20px 25px;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    /* Header */
+    header {
+      background-color: #054a91;
+      color: #fff;
+      padding: 12px 0;
+      font-size: 1.1rem;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      font-weight: 700;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      position: relative;
+    }
+
+    header nav a, 
+    .dropdown button {
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 15px;
+      border-radius: 10px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      font-size: 1rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    header nav a:hover,
+    .dropdown button:hover {
+      background-color: #032a62;
+      color: #a5d8ff;
+    }
+
+    /* Dropdown container */
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Dropdown content */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #054a91;
+      min-width: 120px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      border-radius: 8px;
+      top: 40px;
+      right: 0;
+      z-index: 1;
+      text-align: left;
+    }
+
+    .dropdown-content a {
+      color: #fff;
+      padding: 10px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 0.95rem;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #032a62;
+      color: #a5d8ff;
+    }
+
+    /* Mostrar dropdown al hover */
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Título principal */
+    h1 {
+      color: #012a4a;
+      font-weight: 900;
+      font-size: 2.5rem;
+      margin-bottom: 25px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    }
+
+    /* Imagen */
+    .image-container {
+      max-width: 400px;
+      margin: 0 auto 30px auto;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .image-container:hover {
+      transform: scale(1.05);
+    }
+
+    .image-container img {
+      width: 100%;
+      display: block;
+    }
+
+    /* Secciones */
+    section {
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      background: #ffffffcc;
+      padding: 25px 35px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    section h2 {
+      font-weight: 800;
+      color: #054a91;
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+      border-bottom: 3px solid #0288d1;
+      padding-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    ul {
+      padding-left: 25px;
+      list-style-type: disc;
+      font-size: 1.1rem;
+      color: #2c3e50;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 60px;
+      font-style: italic;
+      color: #555;
+      border-top: 2px solid #0288d1;
+      padding: 20px 0 30px 0;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: 1.2rem;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+      background-color: #e1f0fb;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(2,136,209,0.3);
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      body {
+        padding: 15px 10px;
+      }
+      section {
+        padding: 20px 20px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+      header nav a, .dropdown button {
+        font-size: 0.9rem;
+      }
+      footer {
+        font-size: 1rem;
+        padding: 15px 8px 25px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="quienessomos.html">Quienes somos</a>
+      <a href="visión.html">Visión</a>
+      <a href="misión.html">Misión</a>
+
+      <div class="dropdown" role="menu" aria-label="Danzas del Perú">
+        <button aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-menu">Danzas del Perú ▼</button>
+        <div id="dropdown-menu" class="dropdown-content" role="menu">
+          <a href="costa.html" role="menuitem" target="_blank" rel="noopener noreferrer">Costa</a>
+          <a href="sierra.html" role="menuitem" target="_blank" rel="noopener noreferrer">Sierra</a>
+          <a href="selva.html" role="menuitem" target="_blank" rel="noopener noreferrer">Selva</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Danzas Principales de la Costa Peruana</h1>
+
+    <div class="image-container" tabindex="0" aria-label="Imagen representativa de la Marinera, danza típica de la costa peruana">
+      <img src="costa danza/costa1.jpg" alt="Marinera, danza típica de la costa peruana" />
+    </div>
+
+    <section aria-labelledby="marinera-title">
+      <h2 id="marinera-title">1. Marinera</h2>
+      <ul>
+        <li>Considerada la danza nacional del Perú.</li>
+        <li>Representa el coqueteo y la conquista entre el hombre y la mujer.</li>
+        <li>Se baila con pañuelos y tiene diversas variantes: norteña, limeña y serrana.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="festejo-title">
+      <h2 id="festejo-title">2. Festejo</h2>
+      <ul>
+        <li>De origen afroperuano.</li>
+        <li>Alegre y lleno de energía, expresa fuerza, sensualidad y resistencia cultural.</li>
+        <li>Los tambores y cajones marcan el ritmo principal.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="alcatraz-title">
+      <h2 id="alcatraz-title">3. Alcatraz</h2>
+      <ul>
+        <li>Muy popular en Lima y el Callao.</li>
+        <li>Se baila con un cono de papel o trozo de tela sujeto en la parte trasera del bailarín, que la pareja intenta encender con una vela.</li>
+        <li>Es un baile de picardía y humor.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    © Derechos de autor; Jose Rodrigo Mantilla Medina
+  </footer>
+</body>
+</html>
